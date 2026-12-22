@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Windows: the analysis engine now ships as an optimised build, so processing is much faster. Same features.
+
 ## 0.2.0
 
 - First Windows release: portable x64 build, no installer and no administrator rights needed.
