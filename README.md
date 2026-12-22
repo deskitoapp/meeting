@@ -27,9 +27,9 @@ Offline speech-to-text meeting minutes & live voice transcription. No cloud.<br>
 | Platform | How |
 | :--- | :--- |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoMeeting) |
-| **Windows 10/11 (x64)** | [Download the portable ZIP](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64-portable.zip) — unzip anywhere and run `DeskitoMeeting.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/meeting/releases) |
+| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64-portable.zip) — unzip anywhere and run `Deskito Meeting.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/meeting/releases) |
 
-Updating on Windows: download the new ZIP and replace the folder. Your data lives in your user profile, not in the app folder. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
 
 ## What it does
 
@@ -89,6 +89,8 @@ On-device transcription supports English, Italian, German, Spanish, French and P
 
 Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Relax, we've got this.
 Privacy: https://deskito.app/en/privacy/meeting
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
