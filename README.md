@@ -21,7 +21,7 @@
 <a href="https://www.deskito.app/en/meeting">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Meeting running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Meeting running on Windows"></p>
 
 Deskito Meeting transcribes speech in real time on your phone or PC and turns it into structured minutes: agenda items, decisions, votes and to-dos. Transcription runs locally, sound stays in memory for at most 30 seconds and is never written to disk, and the app has no network permission. Built for meetings that cannot go to the cloud.
 
