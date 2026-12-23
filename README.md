@@ -1,105 +1,184 @@
-<p align="center"><img src="assets/icon.png" width="96" alt="Deskito Meeting icon"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Deskito Meeting icon"></p>
 
 <h1 align="center">Deskito Meeting</h1>
 
-<p align="center"><strong>Real-time meeting minutes, offline and without recording. Nothing leaves the device.</strong><br>
-Offline speech-to-text meeting minutes & live voice transcription. No cloud.<br>
+<p align="center"><strong>Meeting minutes written while you talk: offline speech-to-text on your device, with no audio saved.</strong><br>
 <em>Relax, we've got this.</em></p>
 
 <p align="center">
-<a href="#download">Download</a> ·
-<a href="#privacy">Privacy</a> ·
-<a href="https://www.deskito.app/en/meeting">Website</a> ·
-<a href="https://github.com/deskitoapp">More Deskito apps</a>
+<a href="https://github.com/deskitoapp/meeting/releases/latest"><img alt="Latest Windows release" src="https://img.shields.io/github/v/release/deskitoapp/meeting?label=windows&color=F26B3A"></a>
+<img alt="Android and Windows" src="https://img.shields.io/badge/platforms-Android%20%7C%20Windows-444">
+<img alt="Works offline" src="https://img.shields.io/badge/works-offline-2e7d32">
+<img alt="No account" src="https://img.shields.io/badge/account-not%20needed-2e7d32">
+<img alt="Free for personal use" src="https://img.shields.io/badge/personal%20use-free-1565c0">
 </p>
-
-<p align="center"><img src="assets/feature-graphic-1024x500.png" width="720" alt="Deskito Meeting"></p>
 
 <p align="center">
-<img src="assets/01-home.png" width="200" alt="Deskito Meeting screenshot">
-<img src="assets/02-live.png" width="200" alt="Deskito Meeting screenshot">
-<img src="assets/03-prepare.png" width="200" alt="Deskito Meeting screenshot">
-<img src="assets/04-minutes.png" width="200" alt="Deskito Meeting screenshot">
+<a href="#download"><b>Download</b></a> ·
+<a href="#features">Features</a> ·
+<a href="docs/faq.md">FAQ</a> ·
+<a href="docs/privacy-and-permissions.md">Privacy</a> ·
+<a href="https://www.deskito.app/en/meeting">Website</a>
 </p>
+
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Meeting running on Windows 11"></p>
+
+Deskito Meeting transcribes speech in real time on your phone or PC and turns it into structured minutes: agenda items, decisions, votes and to-dos. Transcription runs locally, sound stays in memory for at most 30 seconds and is never written to disk, and the app has no network permission. Built for meetings that cannot go to the cloud.
+
+## At a glance
+
+| Topic | Details |
+| :--- | :--- |
+| **Platforms** | Android (Google Play) · Windows 10/11 x64 (installer or portable ZIP) |
+| **Account** | Not needed. No sign-up, no ads, no tracking, no analytics. |
+| **Network** | None. Network permissions are removed from the Android app. |
+| **Your data** | On the device, in an encrypted archive. No audio is stored. |
+| **Languages** | Transcription in English, Italian, German, Spanish, French and Portuguese |
+| **Price** | Free for personal and educational use |
+
+## Who it's for
+
+- Law and accounting firms, doctors and HR teams bound by confidentiality
+- Boards, condominium and association meetings, school councils
+- Public bodies and unions
+- Teams that want minutes without uploading a private conversation
 
 ## Download
 
-| Platform | How |
+| Platform | Get it |
 | :--- | :--- |
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoMeeting) |
-| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64-portable.zip) — unzip anywhere and run `Deskito Meeting.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/meeting/releases) |
+| **Windows 10/11 (x64)** | [**Installer (.msi)**](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64.msi) — recommended. Installs for your user only, no administrator rights, Start menu entry. |
+| | [Portable ZIP](https://github.com/deskitoapp/meeting/releases/latest/download/DeskitoMeeting-windows-x64-portable.zip) — unzip anywhere and run `Deskito Meeting.exe`. |
+| **winget** | `winget install Deskito.Meeting` — available once the package is approved in the winget catalog. |
+| **Android** | [Get it on Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoMeeting) |
 
-Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+All versions, release notes and `SHA256SUMS`: [Releases](https://github.com/deskitoapp/meeting/releases). **Updating:** run the new installer over the old one, or replace the portable folder; your data lives in your user profile and is kept. **First launch:** the Windows build is not code-signed yet, so Windows may show an "unknown publisher" warning; compare the file's SHA-256 with `SHA256SUMS` on the release page.
 
-## What it does
+<p align="center">
+<img src="assets/01-home.png" width="190" alt="Deskito Meeting on Android: home">
+<img src="assets/02-live.png" width="190" alt="Deskito Meeting on Android: live">
+<img src="assets/03-prepare.png" width="190" alt="Deskito Meeting on Android: prepare">
+<img src="assets/04-minutes.png" width="190" alt="Deskito Meeting on Android: minutes">
+</p>
 
-Meeting minutes written while you talk. Offline, on-device, no recording.
+<a id="features"></a>
 
-Deskito Meeting transcribes speech in real time right on your device and delivers tidy minutes at the end: agenda items, decisions, votes and to-dos. No Internet, no cloud, no audio saved.
+## Features
 
-### For meetings that can't go to the cloud
+### No audio recording
 
-- Law and accounting firms, doctors, HR, boards, public bodies, unions: when company policy, professional secrecy or common sense rules out uploading a private meeting to an online service.
-- Transcription runs locally on your device: no server, no account, no remote model.
-- The app has zero Internet permission: it cannot send anything anywhere.
-
-### No audio recording on disk
-
-- Sound stays in RAM for 30 seconds at most, just long enough to become text, then is deleted. Never saved to storage.
+- Sound stays in RAM for 30 seconds at most, just long enough to become text, then it is deleted.
 - A live bar shows how many seconds of audio are in memory at that moment.
-- No ads, no tracking, no data collected.
 
-### Offline speech to text, in real time
+### Offline speech-to-text
 
-- On-device transcription in English, Italian, German, Spanish, French and Portuguese.
-- Voice separation: "Voice 1", "Voice 2"… name each speaker and the minutes update.
-- Clean copy (without filler or repetitions) and verbatim transcript, always one tap away.
-- Uncertain words are underlined so you know what to review; add names and acronyms beforehand to cut errors.
+- Real-time transcription on the device in six languages.
+- Voice separation ("Voice 1", "Voice 2"…): name each speaker and the minutes update.
+- Clean copy without filler words, and the verbatim transcript one tap away.
+- Uncertain words are underlined for review; add names and acronyms beforehand to reduce errors.
+- Two quality levels: Balanced for mid-range devices, Maximum for PCs and recent phones; a speed meter warns if the device struggles.
 
-### Two quality levels, live speed
+### Structured minutes
 
-- Balanced: for mid-range phones and PCs (about 6 errors per 100 tokens in our tests).
-- Maximum: for PCs and recent flagship phones, less than half the errors.
-- Live speed meter warns you if the device struggles.
+- Tap stamps as things happen: New item, Decided, Voted, To do.
+- Templates for boards, condominiums, school councils, teams, associations and more.
+- Export to HTML or Markdown, print or save to PDF, or copy the text.
+- Ed25519 seal to verify the minutes were not altered after closing.
 
-### Structured minutes, exportable & sealed
+### Archive and privacy tools
 
-- Tap a stamp as it happens: New item, Decided, Voted, To do.
-- Ready-made templates: board, condominium/HOA, school council, team, association and more.
-- Export to HTML or Markdown, save or print to PDF, or copy the text.
-- Ed25519 cryptographic seal: verifies the minutes were not altered after closing.
+- Encrypted archive for each meeting, unlocked with your fingerprint on Android.
+- Optional helper to prepare text for an external assistant: names are masked as "Person A, B…" before copying and restored when pasting back.
 
-### Optional "ask your AI" & encrypted archive
+## How your data moves
 
-- Optional local helper: pick a prompt template, mask names as "Person A, B…" before copying out, and restore names when pasting back.
-- Encrypted per-meeting archive opened with your fingerprint; keeps listening with the screen off via a visible notification and calm screen mode.
+```mermaid
+flowchart LR
+  you(["You"]) --> app["Deskito Meeting<br/>on your phone or PC"]
+  app --> files[("Files on your device<br/>PDF · exports · backups")]
+  app -.-x|"no network permission"| net(("Internet"))
+```
 
-The text is transcribed automatically: review it before signing the minutes.
+The Android app has no network permission: it cannot send audio, text or anything else anywhere.
 
-### Frequently asked questions
+## Technical details
 
-**Does Deskito Meeting record audio or send data to the cloud?**
-No. The app has zero Internet permission, no account and no cloud server. Audio stays in RAM for 30 seconds at most while transcribed locally, then is erased and never written to disk.
+| Item | Specification |
+| :--- | :--- |
+| **Languages** | English, Italian, German, Spanish, French, Portuguese |
+| **Audio** | In memory only, at most 30 seconds, never saved |
+| **Export** | HTML, Markdown, PDF (print), plain text |
+| **Integrity** | Ed25519 seal on closed minutes |
 
-**How are voices separated and minutes exported?**
-Voices are separated locally within the current meeting ("Voice 1", "Voice 2"…), structured with live stamps, and exported to HTML, Markdown or printable PDF with an Ed25519 integrity seal.
+## On Windows
 
-**Which languages work offline and how is the archive protected?**
-On-device transcription supports English, Italian, German, Spanish, French and Portuguese. Saved minutes live in an encrypted local archive unlocked by your fingerprint.
+- Transcribes from the PC microphone. The Maximum quality level is designed for PCs.
+- Speech recognition runs on the CPU; a recent processor gives the best live speed.
+- The archive is protected on the PC; fingerprint unlock is on Android.
+- Data folder: `%LOCALAPPDATA%\DeskitoMeeting`. Back it up to keep your work; it is not removed when you update or uninstall.
 
-Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Relax, we've got this.
-Privacy: https://deskito.app/en/privacy/meeting
+## Frequently asked questions
 
-**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+<details><summary><b>Does Deskito Meeting record the meeting?</b></summary>
 
-## Privacy
+No. Audio stays in memory for at most 30 seconds while it is transcribed, then it is erased. Nothing is written to disk.
 
-- Works offline. No account, no ads, no tracking, no analytics.
-- Your files stay on your device, or travel only over your own local network when you send them.
-- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · Terms: [www.deskito.app/en/terms](https://www.deskito.app/en/terms)
+</details>
 
-## About
+<details><summary><b>Does it send anything to the cloud?</b></summary>
 
-Deskito Meeting is part of [Deskito](https://www.deskito.app/en), a family of offline-first apps for Android and Windows. Source code is not public; this repository hosts the Windows releases, documentation and changelog.
+No. The Android app has no network permission, no account and no server. Transcription runs on the device.
 
-Questions: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com) · Website: [www.deskito.app/en/meeting](https://www.deskito.app/en/meeting)
+</details>
+
+<details><summary><b>Which languages are supported offline?</b></summary>
+
+English, Italian, German, Spanish, French and Portuguese.
+
+</details>
+
+<details><summary><b>Can it tell speakers apart?</b></summary>
+
+Yes, within a meeting: voices are labelled "Voice 1", "Voice 2" and so on, and you can give them names.
+
+</details>
+
+<details><summary><b>How accurate is it?</b></summary>
+
+In our tests the Balanced level made about 6 errors per 100 tokens; Maximum, for PCs and recent phones, less than half. Uncertain words are underlined for review.
+
+</details>
+
+All 10 answers: [docs/faq.md](docs/faq.md)
+
+## Good to know
+
+- Text is transcribed automatically: review it before signing the minutes.
+
+**This page in other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+
+## License and support
+
+- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
+- Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
+- Source code is not public. This repository hosts the Windows releases, documentation and changelog.
+
+## More Deskito apps
+
+| App | What it does |
+| :--- | :--- |
+| [Deskito Factory](https://github.com/deskitoapp/factory) | Read machine and PLC tags from your phone — no heavy vendor suites. |
+| [Deskito Flow](https://github.com/deskitoapp/flow) | Plan a real project with Gantt and deadlines without a steep course. |
+| [Deskito Notes](https://github.com/deskitoapp/notes) | Do the inspection and hand over the PDF report before leaving. |
+| [Deskito Print](https://github.com/deskitoapp/print) | Print labels, barcodes and packing forms right from the warehouse. |
+| [Deskito Diff](https://github.com/deskitoapp/diff) | Return to the exact spot and see what changed between two photos. |
+| [Deskito Space](https://github.com/deskitoapp/space) | Walk through a room and get a 2D floor plan and a 360° tour in one file. |
+| [Deskito Measure](https://github.com/deskitoapp/measure) | Count and measure parts in seconds from a single photo. |
+| [Deskito Send](https://github.com/deskitoapp/send) | Move files and notes between phone and PC — no cables, no cloud. |
+| [Deskito Pulse](https://github.com/deskitoapp/pulse) | Hear if a machine is unhealthy with your phone — before it breaks. |
+| [Deskito MQTT](https://github.com/deskitoapp/mqtt) | Local MQTT broker, live topic inspector, bridge and IoT dashboards offline. |
+| [Deskito Expenses](https://github.com/deskitoapp/expenses) | Offline expense reports: receipts, mileage and trips ready in PDF and XLSX. |
+| [Deskito Net](https://github.com/deskitoapp/net) | Your network explained on a live map: devices, open ports and checks offline. |
+
+<p align="center"><sub>Deskito Meeting is part of <a href="https://www.deskito.app/en">Deskito</a>: simple apps for field and office work that run on your device, with no account and no cloud.</sub></p>
